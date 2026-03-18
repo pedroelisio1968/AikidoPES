@@ -12,11 +12,11 @@ packages:
   - 'tools/scripts/seed'
   - 'tools/scripts/seed-exams'
   - 'packages/*'
-
 packageExtensions:
   '@testing-library/jest-dom':
     peerDependencies:
       vitest: '*'
-
 hoistPattern:
   - '!*eslint*'
+overrides:
+  elliptic@<=6.6.0: 6.6.0
